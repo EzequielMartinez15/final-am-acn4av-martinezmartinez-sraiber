@@ -1,0 +1,75 @@
+package finalam.am.acn4av.martinezmartinez.sraiber.model;
+
+public class EjercicioRutina {
+    private String idEnFirebase;
+    private String nombre;
+    private int series;
+    private int repeticiones;
+    private int imagen;
+    private String nombreImg;
+
+    public EjercicioRutina(String idEnFirebase, String nombre, int series, int repeticiones, int imagen) {
+        this.idEnFirebase = idEnFirebase;
+        this.nombre = nombre;
+        this.series = series;
+        this.repeticiones = repeticiones;
+        this.imagen = imagen;
+    }
+    public EjercicioRutina(String idEnFirebase, String nombre, int series, int repeticiones, String nombreImg) {
+        this.idEnFirebase = idEnFirebase;
+        this.nombre = nombre;
+        this.series = series;
+        this.repeticiones = repeticiones;
+        this.nombreImg = nombreImg;
+    }
+
+    public EjercicioRutina(String nombre, int series, int repeticiones, String nombreImg) {
+        this.nombre = nombre;
+        this.series = series;
+        this.repeticiones = repeticiones;
+        this.nombreImg = nombreImg;
+    }
+    public void setNombre(String nombre) {
+        this.nombre = nombre;
+    }
+
+    public void setSeries(int series) {
+        this.series = series;
+    }
+
+    public void setRepeticiones(int repeticiones) {
+        this.repeticiones = repeticiones;
+    }
+
+    public String getNombre() {
+        return nombre;
+    }
+
+    public int getSeries() {
+        return series;
+    }
+
+    public int getRepeticiones() {
+        return repeticiones;
+    }
+
+    public int getImagen() {
+        return imagen;
+    }
+
+    public String getIdEnFirebase() {
+        return idEnFirebase;
+    }
+
+    public void setIdEnFirebase(String idEnFirebase) {
+        this.idEnFirebase = idEnFirebase;
+    }
+
+    public String getNombreImg() {
+        return nombreImg;
+    }
+
+    public void setNombreImg(String nombreImg) {
+        this.nombreImg = nombreImg;
+    }
+}

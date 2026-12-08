@@ -1,4 +1,4 @@
-# Marber — Informe del segundo parcial
+# Marber — Informe del final
 
 **Materia:** Aplicaciones Móviles · **Profesor:** Sergio Medina
 **Integrantes:** Ezequiel Martínez Martínez · Tomás Sraiber
@@ -86,7 +86,7 @@ La barra inferior queda fija: `HomeActivity` funciona como contenedor y cambia d
 
 **Funcionalidades:** muestra cada ejercicio con sus series y notas, y compara peso y repeticiones con el registro anterior del mismo ejercicio.
 
-**Flujo:** se abre desde Inicio, desde el Historial o al finalizar un entrenamiento. Recibe el ID del entrenamiento como extra.
+**Flujo:** se abre desde Inicio o desde Historial. Recibe el ID del entrenamiento como extra.
 
 ### 5. Historial
 
