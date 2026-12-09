@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "finalam.am.acn4av.martinezmartinez.sraiber"
+    namespace = "marberfinal.am.acn4av.martinezmartinez.sraiber"
     compileSdk {
         version = release(37)
     }
