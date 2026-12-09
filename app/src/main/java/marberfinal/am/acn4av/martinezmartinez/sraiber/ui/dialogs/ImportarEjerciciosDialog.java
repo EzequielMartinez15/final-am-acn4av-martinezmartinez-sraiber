@@ -7,6 +7,7 @@ import android.widget.*;
 import androidx.annotation.NonNull;
 import androidx.appcompat.app.AlertDialog;
 import androidx.fragment.app.DialogFragment;
+import com.android.volley.AuthFailureError;
 import com.android.volley.RequestQueue;
 import com.android.volley.toolbox.*;
 import com.google.android.material.dialog.MaterialAlertDialogBuilder;
@@ -33,8 +34,9 @@ public class ImportarEjerciciosDialog extends DialogFragment {
         int margen = UiEntrenamiento.dp(requireContext(), 20); contenido.setPadding(margen, margen, margen, margen);
         ScrollView scroll = new ScrollView(builder.getContext()); scroll.addView(contenido);
         UiEntrenamiento.texto(contenido, getString(R.string.json_ayuda), 14, false);
+        String urlEjemplo = getString(R.string.json_url_ejemplo);
         url = UiEntrenamiento.campo(contenido, R.string.json_url,
-                state == null ? getString(R.string.json_url_ejemplo) : state.getString("url", ""),
+                state == null ? urlEjemplo : state.getString("url", ""),
                 InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_VARIATION_URI);
         resumen = UiEntrenamiento.texto(contenido, "", 14, false);
         AlertDialog dialog = builder.setTitle(R.string.importar_json).setView(scroll)
@@ -72,7 +74,14 @@ public class ImportarEjerciciosDialog extends DialogFragment {
             }, error -> {
                 if (!isAdded() || getDialog() != dialog) return;
                 b.setEnabled(true); url.setError(getString(R.string.json_error));
-            }));
+            }) {
+                @Override public Map<String, String> getHeaders() throws AuthFailureError {
+                    if (urlEjemplo.equals(enlace)) {
+                        return Collections.singletonMap("Accept", "application/vnd.github.raw+json");
+                    }
+                    return super.getHeaders();
+                }
+            });
         }));
         return dialog;
     }

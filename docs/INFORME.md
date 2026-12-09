@@ -9,7 +9,7 @@ Está hecha en Android Studio con Java y XML. Usa Firebase Authentication para l
 
 ## Mockups
 
-Las láminas siguen el mismo formato que los mockups del primer parcial: una por pantalla, numeradas según el flujo de uso, con la pantalla montada en un marco de teléfono. Las pantallas se capturaron en un emulador Pixel 8 Pro con datos de prueba (cuenta, rutinas y entrenamientos de ejemplo). Todas están en [`docs/mockups/`](mockups/).
+Las láminas muestran las pantallas en un marco de teléfono y están numeradas según el flujo de uso. Las pantallas se capturaron en un emulador Pixel 8 Pro con datos de prueba (cuenta, rutinas y entrenamientos de ejemplo). Todas están en [`docs/mockups/`](mockups/).
 
 <img src="mockups/00-vista-general.png" width="100%">
 
@@ -22,7 +22,7 @@ flowchart LR
         Ejercicios --- Rutinas --- Inicio --- Historial --- Perfil
     end
     Inicio -->|Empezar o retomar| Entrenamiento
-    Entrenamiento -->|Finalizar| DetalleE["Detalle del entrenamiento"]
+    Entrenamiento -->|Finalizar y guardar| Inicio
     Inicio -->|Ver entrenamiento| DetalleE
     Historial -->|Elegir un día| DetalleE
     Rutinas -->|Ver rutina| DetalleR["Detalle de rutina"]

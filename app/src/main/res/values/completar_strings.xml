@@ -16,7 +16,7 @@
     <string name="foto_previsualizar">Ver foto</string>
     <string name="importar_json">Importar ejercicios desde URL</string>
     <string name="json_url">URL HTTPS del archivo JSON</string>
-    <string name="json_url_ejemplo" translatable="false">https://raw.githubusercontent.com/EzequielMartinez15/parcial-2-am-acn4av-martinezmartinez-sraiber/master/data/ejercicios.json</string>
+    <string name="json_url_ejemplo" translatable="false">https://api.github.com/repositories/1380541400/contents/data/ejercicios.json?ref=master</string>
     <string name="json_ayuda">El archivo debe contener una lista de ejercicios con nombre, grupoMuscular y nombreFoto. Podés revisar los nombres antes de agregarlos a tu catálogo.</string>
     <string name="json_revisar">Revisar</string>
     <string name="json_confirmar">Agregar %1$d ejercicios a mi catálogo</string>
