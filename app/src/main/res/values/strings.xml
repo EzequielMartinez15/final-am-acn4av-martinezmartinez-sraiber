@@ -1,6 +1,6 @@
 <resources>
-    <string name="app_name">Marber</string>
-    <string name="brand_title">MARBER</string>
+    <string name="app_name">Marber Final</string>
+    <string name="brand_title">MARBER FINAL</string>
     <string name="brand_tagline">Entrenás vos. Del resto nos encargamos nosotros.</string>
     <string name="login_email">Email</string>
     <string name="login_password">Contraseña</string>
@@ -13,7 +13,7 @@
     <string name="error_email_invalid">El email no es válido</string>
     <string name="error_password_required">Ingresá tu contraseña</string>
     <string name="error_password_short">Mínimo 6 caracteres</string>
-    <string name="login_welcome">¡Bienvenido a Marber!</string>
+    <string name="login_welcome">¡Bienvenido a Marber Final!</string>
     <string name="forgot_password_coming_soon">Próximamente</string>
     <string name="create_account_coming_soon">Próximamente</string>
     <string name="description_img_exercise">Imagen del ejercicio</string>
